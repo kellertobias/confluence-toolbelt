@@ -9,7 +9,7 @@
     "jira"
   ],
   "homepage": "https://github.com/kellertobias/confluence-toolbelt",
-  "version": "2.13.4",
+  "version": "2.13.5",
   "type": "module",
   "main": "dist/cli.js",
   "bin": {

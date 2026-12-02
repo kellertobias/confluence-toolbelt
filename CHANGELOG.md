@@ -1,3 +1,7 @@
+## <small>2.13.5 (2026-12-02)</small>
+
+* fix(security): patch Toolbelt runtime and build dependencies ([c35841f](https://github.com/kellertobias/confluence-toolbelt/commit/c35841f))
+
 ## <small>2.13.4 (2026-09-01)</small>
 
 * Merge origin/main (2.13.3 release) ([a390ae6](https://github.com/kellertobias/confluence-toolbelt/commit/a390ae6))
