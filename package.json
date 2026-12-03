@@ -36,6 +36,9 @@
     "node": ">=18"
   },
   "overrides": {
+    "@semantic-release/npm": {
+      "npm": "12.2.3"
+    },
     "obsidian": {
       "@codemirror/state": "$@codemirror/state",
       "@codemirror/view": "$@codemirror/view"

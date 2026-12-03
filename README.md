@@ -59,6 +59,7 @@ you have edited since their last sync are skipped and listed afterwards — turn
 local changes** in the dialog if you want a hard reset from Confluence instead.
 
 Releases are produced by [`@semantic-release`](.releaserc.json) on every push to `main`: it computes the version from Conventional Commits, syncs `manifest.json`/`versions.json` ([version-bump.mjs](version-bump.mjs)), bundles the plugin, and attaches the assets to the GitHub release. CI ([.github/workflows/ci.yml](.github/workflows/ci.yml)) builds, tests, type-checks, and bundles the plugin (including a node-builtin guard for mobile-safety) on every PR.
+The release workflow pins Node.js and uses the npm version declared in the `@semantic-release/npm` override in `package.json`.
 
 ## CLI
 
